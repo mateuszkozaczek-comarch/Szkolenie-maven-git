@@ -23,5 +23,7 @@ public class HelloController {
         model.addAttribute("name", name);
         return "hello";
     }
+    //cos
+    //jakies nowe linie z feature
 
 }
